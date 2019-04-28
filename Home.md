@@ -5,19 +5,50 @@ version 1.0
 It is a simple shell-hysh in linux/unix system.
 
 ## COMMANDS
-`hysh` : introduce how to use hysh
+`hysh` : introduce how to use hysh<br>
+
 `ls` : list files(directories) in the current path<br>
+ * -al, -all -la : List long format including hidden files.
+ * --help, -h : Show help.
+
 `pwd` : print the name of the current(working) directory<br>
+
 `cd` : change the current working directory<br>
+
 `mkdir` : make a directory<br>
+ * -p : If the parent directories don't exist, this command creates them.
+ * -C : Make a directory and move to it.
+ * --help, -h : Show help.
+
 `rm` : remove files or directories<br>
+ * -r : Attempt to remove the file hierarchy(directory) rooted in each file argument. (need to develop)
+ * -hd : Hide a file as if it were deleted.
+ * -u : Undo remove -hd
+ * --help, -h : Show help.
+
 `mv` : moves one or more files or directories from one place to another<br>
+ * -C : Move to the directory where a file is moved.
+ * --help, -h : Show help.
+
 `cp` : copy a file or a directory from one directory to another<br>
+ * -C : Move the directory where has the copied file, after coping source file.
+ * -m : copy a file renamed.
+ * --help, -h : Show help.
+
 `echo` : output the strings it is being passed as arguments<br>
+
 `cat` : concatenate and print files<br>
+
 `clear` : bring the command line on top of the terminal<br>
+
 `hello` : create a hello.c that prints 'hello world!'<br>
+ * -p : create hello.c in a path that user input.
+ * -mf <path>: create hello.c with Makefile.
+ * --help, -h : Show help.
+
 `history` : list a history that user commanded<br>
+ * -mc : It is a macro of executing last <integer> commands by 500 cmds. (need to develop)
+ * --help, -h : Show help.
 
 ## REQUIREMENTS
  - gcc
