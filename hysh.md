@@ -8,6 +8,7 @@ version 1.0
 - [GETTING STARTED](#GETTING-STARTED)<br>
 - [DEVELOPMENT](#DEVELOPMENT)<br>
 - [FOR DEVELOPER](#FOR-DEVELOPER)<br>
+- [TODO](#TODO)<br>
 
 ## INTRODUCTION
 It is a simple shell-hysh in linux/unix system.
@@ -173,3 +174,10 @@ Encourage the use of comments using `//` for code and `/* */` for introduction o
 
 #### Indent
 We use 4 spaces of indent. DO NOT USE TAB.
+
+## TODO
+- [ ] make `rm -r` that remove a directory hierarchy
+- [ ] modify `grep` function
+- [ ] implement `pipe` function using FIFO file
+- [ ] add some options in `ls`
+- [ ] add more commands: ps, kill, etc...
