@@ -128,7 +128,9 @@ The `cd` and the `history` functions are in `hysh.c` file but later they would m
 #### Limit
 I had attempted to implement the `exec` family of functions by my own. So I made each functions execute and then `exit()` them after they finished. `exit()`, however, could terminate only its child process and it brought that `cd` could not be reflected to the parent process. As a result, any `cd` could not look like execution. I decided to waive 'quit' by `exit()` and let `hysh` run until user signal `⌃C`.<br>
 
-There is a function of background(&) process, but for the above reason it dose not work well.
+There is a function of background(&) process, but for the above reason it dose not work well.<br>
+
+Some `warnings` would occur when you compile the file. Please ignore it.
 
 ## FOR DEVELOPER
 
