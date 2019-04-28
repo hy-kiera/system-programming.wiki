@@ -2,12 +2,12 @@
 version 1.0
 
 ## CONTENTS
-[INTRODUCTION](#INTRODUCTION)<br>
-[COMMANDS](#COMMANDS)<br>
-[REQUIREMENTS](#REQUIREMENTS)<br>
-[GETTING STARTED](#GETTING-STARTED)<br>
-[DEVELOPMENT](#DEVELOPMENT)<br>
-[FOR DEVELOPER](#FOR-DEVELOPER)<br>
+- [INTRODUCTION](#INTRODUCTION)<br>
+- [COMMANDS](#COMMANDS)<br>
+- [REQUIREMENTS](#REQUIREMENTS)<br>
+- [GETTING STARTED](#GETTING-STARTED)<br>
+- [DEVELOPMENT](#DEVELOPMENT)<br>
+- [FOR DEVELOPER](#FOR-DEVELOPER)<br>
 
 ## INTRODUCTION
 It is a simple shell-hysh in linux/unix system.
@@ -135,8 +135,30 @@ int function_name(int param1, char param2){
 }
 ```
 
+You need to use one <space> between every words except a brace which is near to parentheses.
+DO NOT:
+```
+int main(int argc, char *args[]){
+    int i;
+    for(i=0;i<argc;i++){
+        printf("%s\n",args[i]);
+    }
+}
+```
+
+You can write code one line if it possible and it is recommended.
+DO:
+```
+void func(void){
+    int a;
+    
+    a = 0;
+    if (a == 0) printf("%d\n", a);
+}
+```
+
 #### Variable
-You should declare variable first and then use it. Variables are using underbar format.
+You should declare variable first and then use it. Variables are using `underbar` format.
 DO:
 ```
 void func_name(void){
@@ -149,4 +171,5 @@ void func_name(void){
 #### Comment
 Encourage the use of comments using `//` for code and `/* */` for introduction of function.
 
-####
+#### Indent
+We use 4 spaces of indent. DO NOT USE TAB.
