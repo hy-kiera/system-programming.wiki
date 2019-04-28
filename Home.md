@@ -19,10 +19,12 @@ It is a simple shell-hysh in linux/unix system.
 `hello` : create a hello.c that prints 'hello world!'<br>
 `history` : list a history that user commanded<br>
 
-## GETTING STARTED
-hysh is running in linux/unix system.<br>
-Ubuntu or macOS is recommended.<br>
+## REQUIREMENTS
+ - gcc
+ - git
+ - linux/unix OS (Ubuntu or macOS)
 
+## GETTING STARTED
 1. clone this repository in your working directory.<br>
 ```
 $ git clone https://github.com/hy-kiera/system-programming
@@ -37,4 +39,32 @@ $ make
 3. execution hysh!<br>
 ```
 $ ./hysh
+```
+
+## directory hierarchy
+```
+term_project
+├── Makefile
+├── bin
+│   ├── README.md
+│   ├── cat.c
+│   ├── clear.c
+│   ├── cp.c
+│   ├── echo.c
+│   ├── execution.c
+│   ├── grep.c
+│   ├── hello.c
+│   ├── ls.c
+│   ├── mkdir.c
+│   ├── mv.c
+│   ├── pwd.c
+│   ├── rm.c
+│   └── utils
+│       ├── file_size.c
+│       └── get_type.c
+├── headers
+│   ├── cmds.h
+│   ├── execute.h
+│   └── utils.h
+└── hysh.c
 ```
