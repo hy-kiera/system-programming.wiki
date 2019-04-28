@@ -41,7 +41,7 @@ $ make
 $ ./hysh
 ```
 
-## directory hierarchy
+## DEVELOPMENT
 ```
 term_project
 ├── Makefile
@@ -68,3 +68,4 @@ term_project
 │   └── utils.h
 └── hysh.c
 ```
+The main function is in `hysh.c` that get user input and call `execution()` which is in `bin/execution.c` and do not stop running before `⌃C` user input. 
