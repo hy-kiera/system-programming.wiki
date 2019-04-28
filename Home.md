@@ -18,3 +18,21 @@ It is a simple shell-hysh in linux/unix system.
 `hello` : create a hello.c that prints 'hello world!'<br>
 
 ## GETTING STARTED
+hysh is running in linux/unix system.<br>
+Ubuntu or macOS is recommended.<br>
+
+1. clone this repository in your working directory.<br>
+```
+$ git clone https://github.com/hy-kiera/system-programming
+```
+
+2. go into `term_project` directory and `make` exe file.<br>
+```
+$ cd term_project
+$ make
+```
+
+3. execution hysh!<br>
+```
+$ ./hysh
+```
