@@ -176,7 +176,8 @@ Encourage the use of comments using `//` for code and `/* */` for introduction o
 We use 4 spaces of indent. DO NOT USE TAB.
 
 ## TODO
-- [ ] make `rm -r` that remove a directory hierarchy
+- [ ] make `rm -r` that removes a directory hierarchy
+- [ ] make `history -mc <n>` that is a macro of executing last <integer> commands by 500 commands
 - [ ] modify `grep` function
 - [ ] implement `pipe` function using FIFO file
 - [ ] add some options in `ls`
