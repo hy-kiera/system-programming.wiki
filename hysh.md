@@ -106,7 +106,7 @@ term_project
 │   └── utils.h
 └── hysh.c
 ```
-The main function is in `hysh.c` that gets user input and call `execution()` which is in `bin/execution.c` and does not stop running before `⌃C` user input. I fork a process so that you could may use process background with `&`. In `bin/`, there are several functions of commands: cat, clear, cp, echo, hello, ls, mkdir, mv, pwd, rm, grep(need to develop). There is `execution()` -in `execution.c`- that investigates user input and call the correct command function. The `bin/utils/` directory has some utilities used in command functions. There are headers in `headers/` which connect with command function, exeution, and hysh.
+The main function is in `hysh.c` that gets user input and call `execution()` which is in `bin/execution.c` and does not stop running before `⌃C` user input. In `bin/`, there are several functions of commands: cat, clear, cp, echo, hello, ls, mkdir, mv, pwd, rm, grep(need to develop). There is `execution()` -in `execution.c`- that investigates user input and call the correct command function. The `bin/utils/` directory has some utilities used in command functions. There are headers in `headers/` which connect with command function, exeution, and hysh.
 ```
              ------             -----------            -----------
             |hysh.c| <-------> |execution.c| -------> ├── cat.c   |
@@ -124,7 +124,9 @@ The main function is in `hysh.c` that gets user input and call `execution()` whi
 The `cd` and the `history` functions are in `hysh.c` file but later they would move into `bin/`.
 
 #### Limit
-I had attempted to implement the `exec` family of functions by my own. So I made each functions execute and then `exit()` them after they finished. `exit()`, however, could terminate only its child process and it brought that `cd` could not be reflected to the parent process. As a result, any `cd` could not look like execution. I decided to waive 'quit' by `exit()` and let `hysh` run until user signal `⌃C`.
+I had attempted to implement the `exec` family of functions by my own. So I made each functions execute and then `exit()` them after they finished. `exit()`, however, could terminate only its child process and it brought that `cd` could not be reflected to the parent process. As a result, any `cd` could not look like execution. I decided to waive 'quit' by `exit()` and let `hysh` run until user signal `⌃C`.<br>
+
+There is a function of background(&) process, but for the above reason it dose not work well.
 
 ## FOR DEVELOPER
 
@@ -182,4 +184,5 @@ I use 4 spaces of indent. DO NOT USE TAB.
 - [ ] modify `grep` function
 - [ ] implement `pipe` function using FIFO file
 - [ ] add some options in `ls`
+- [ ] allow background process(&) work well
 - [ ] add more commands: ps, kill, etc...
