@@ -1,6 +1,3 @@
-# hysh
-version 1.0
-
 ## CONTENTS
 - [INTRODUCTION](#INTRODUCTION)<br>
 - [COMMANDS](#COMMANDS)<br>
@@ -11,7 +8,8 @@ version 1.0
 - [TODO](#TODO)<br>
 
 ## INTRODUCTION
-It is a simple shell-hysh in linux/unix system.
+It is a simple shell-hysh in linux/unix system.<br>
+hysh - version 1.0
 
 ## COMMANDS
 `hysh` : introduce how to use hysh<br>
@@ -108,7 +106,7 @@ term_project
 │   └── utils.h
 └── hysh.c
 ```
-The main function is in `hysh.c` that gets user input and call `execution()` which is in `bin/execution.c` and does not stop running before `⌃C` user input. In `bin/`, there are several functions of commands: cat, clear, cp, echo, hello, ls, mkdir, mv, pwd, rm, grep(need to develop). There is `execution()` -in `execution.c`- that investigates user input and call the correct command function. The `bin/utils/` directory has some utilities used in command functions. There are headers in `headers/` which connect with command function, exeution, and hysh.
+The main function is in `hysh.c` that gets user input and call `execution()` which is in `bin/execution.c` and does not stop running before `⌃C` user input. I fork a process so that you could may use process background with `&`. In `bin/`, there are several functions of commands: cat, clear, cp, echo, hello, ls, mkdir, mv, pwd, rm, grep(need to develop). There is `execution()` -in `execution.c`- that investigates user input and call the correct command function. The `bin/utils/` directory has some utilities used in command functions. There are headers in `headers/` which connect with command function, exeution, and hysh.
 ```
              ------             -----------            -----------
             |hysh.c| <-------> |execution.c| -------> ├── cat.c   |
@@ -125,10 +123,13 @@ The main function is in `hysh.c` that gets user input and call `execution()` whi
 ```
 The `cd` and the `history` functions are in `hysh.c` file but later they would move into `bin/`.
 
+#### Limit
+I had attempted to implement the `exec` family of functions by my own. So I made each functions execute and then `exit()` them after they finished. `exit()`, however, could terminate only its child process and it brought that `cd` could not be reflected to the parent process. As a result, any `cd` could not look like execution. I decided to waive 'quit' by `exit()` and let `hysh` run until user signal `⌃C`.
+
 ## FOR DEVELOPER
 
 #### Formatting
-You should put braces near to parentheses.
+You should put braces near to parentheses.<br>
 DO:
 ```
 int function_name(int param1, char param2){
@@ -136,7 +137,7 @@ int function_name(int param1, char param2){
 }
 ```
 
-You need to use one <space> between every words except a brace which is near to parentheses.
+You need to use one <space> between every words except a brace which is near to parentheses.<br>
 DO NOT:
 ```
 int main(int argc, char *args[]){
@@ -147,7 +148,7 @@ int main(int argc, char *args[]){
 }
 ```
 
-You can write code one line if it possible and it is recommended.
+You can write code one line if it possible and it is recommended.<br>
 DO:
 ```
 void func(void){
@@ -159,7 +160,7 @@ void func(void){
 ```
 
 #### Variable
-You should declare variable first and then use it. Variables are using `underbar` format.
+You should declare variable first and then use it. Variables are using `underbar` format.<br>
 DO:
 ```
 void func_name(void){
@@ -170,10 +171,10 @@ void func_name(void){
 ```
 
 #### Comment
-Encourage the use of comments using `//` for code and `/* */` for introduction of function.
+Encourage the use of comments using `//` for code and `/* */` for introduction of function.<br>
 
 #### Indent
-We use 4 spaces of indent. DO NOT USE TAB.
+I use 4 spaces of indent. DO NOT USE TAB.
 
 ## TODO
 - [ ] make `rm -r` that removes a directory hierarchy
