@@ -69,3 +69,17 @@ term_project
 └── hysh.c
 ```
 The main function is in `hysh.c` that gets user input and call `execution()` which is in `bin/execution.c` and does not stop running before `⌃C` user input. In `bin/`, there are several functions of commands: cat, clear, cp, echo, hello, ls, mkdir, mv, pwd, rm, grep(need to develop). There is `execution()` -in `execution.c`- that investigates user input and call the correct command function. The `bin/utils/` directory has some utilities used in command functions. There are headers in `headers/` which connect with command function, exeution, and hysh.
+```
+                            ------          -----------           -----------
+                           |hysh.c|------- |execution.c| --------├── cat.c   |
+                            ------          -----------          ├── clear.c |
+                                                                 ├── cp.c    |
+                                                                 ├── echo.c  |
+                                                                 ├── hello.c |
+                                                                 ├── ls.c    |
+                                                                 ├── mkdir.c |
+                                                                 ├── mv.c    |
+                                                                 ├── pwd.c   |
+                                                                 ├── rm.c    |
+                                                                  -----------
+```
