@@ -6,7 +6,7 @@
 - [REQUIREMENTS](#REQUIREMENTS)<br>
 - [GETTING STARTED](#GETTING-STARTED)<br>
 - [DEVELOPMENT](#DEVELOPMENT)<br>
-- [FOR DEVELOPER](#FOR-DEVELOPER)<br>
+- [CODE STYLE](#CODE-STYLE)<br>
 - [TODO](#TODO)<br>
 
 ## INTRODUCTION
@@ -132,7 +132,7 @@ There is a function of background(&) process, but for the above reason it dose n
 
 Some `warnings` would occur when you compile the file. Please ignore it.
 
-## FOR DEVELOPER
+## CODE STYLE
 
 #### Formatting
 You should put braces near to parentheses.<br>
