@@ -115,3 +115,30 @@ The main function is in `hysh.c` that gets user input and call `execution()` whi
                                                        -----------
 ```
 The `cd` and the `history` functions are in `hysh.c` file but later they would move into `bin/`.
+
+## FOR DEVELOPER
+
+#### Formatting
+You should put braces near to parentheses.
+DO:
+```
+int function_name(int param1, char param2){
+    // CODE
+}
+```
+
+#### Variable
+You should declare variable first and then use it. Variables are using underbar format.
+DO:
+```
+void func_name(void){
+    int cnt;
+    
+    cnt++;
+}
+```
+
+#### Comment
+Encourage the use of comments using `//` for code and `/* */` for introduction of function.
+
+####
