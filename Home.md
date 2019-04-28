@@ -5,6 +5,7 @@ version 1.0
 It is a simple shell-hysh in linux/unix system.
 
 ## COMMANDS
+`hysh` : introduce how to use hysh
 `ls` : list files(directories) in the current path<br>
 `pwd` : print the name of the current(working) directory<br>
 `cd` : change the current working directory<br>
@@ -16,6 +17,7 @@ It is a simple shell-hysh in linux/unix system.
 `cat` : concatenate and print files<br>
 `clear` : bring the command line on top of the terminal<br>
 `hello` : create a hello.c that prints 'hello world!'<br>
+`history` : list a history that user commanded<br>
 
 ## GETTING STARTED
 hysh is running in linux/unix system.<br>
